@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Builds ChocoNET/**/*.cs unchanged as ChocoNET.dll on any platform (SPEC.md, Running). -->
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>ChocoNET</AssemblyName>
+    <RootNamespace>ChocoNET</RootNamespace>
+    <LangVersion>8.0</LangVersion>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <CLIToolsDll Condition="'$(CLIToolsDll)' == ''">$(MSBuildThisFileDirectory)../../../CLITools/CLITools/bin/Debug/CLITools.dll</CLIToolsDll>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../ChocoNET/**/*.cs" />
+    <Reference Include="CLITools">
+      <HintPath>$(CLIToolsDll)</HintPath>
+      <Private>true</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

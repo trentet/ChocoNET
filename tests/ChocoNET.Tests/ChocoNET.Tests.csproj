@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Test runner for TC-CN-01..10 (SPEC.md). It loads the built ChocoNET.dll by path and uses no test packages. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <RootNamespace>ChocoNET.Tests</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="../vendor/choco-upgrade-switches.txt" CopyToOutputDirectory="PreserveNewest" Link="choco-upgrade-switches.txt" />
+  </ItemGroup>
+</Project>

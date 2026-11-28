@@ -1,0 +1,89 @@
+# Source: https://docs.chocolatey.org/en-us/choco/commands/upgrade/ ("Deployed from f53b8f9"), read 28 Nov 2026.
+# The "Options and Switches" section, one switch syntax line per entry, verbatim and in page order (86 entries).
+# Usage line on the same page: choco upgrade <pkg|all> [<pkg2> <pkgN>] [<options/switches>]
+-?, --help, -h
+--online
+-d, --debug
+-v, --verbose
+--trace
+--nocolor, --no-color
+--acceptlicense, --accept-license
+-y, --yes, --confirm
+-f, --force
+--noop, --whatif, --what-if
+-r, --limitoutput, --limit-output
+--include-headers
+--timeout, --execution-timeout=VALUE
+-c, --cache, --cachelocation, --cache-location=VALUE
+--allowunofficial, --allow-unofficial, --allowunofficialbuild, --allow-unofficial-build
+--failstderr, --failonstderr, --fail-on-stderr, --fail-on-standard-error, --fail-on-error-output
+--use-system-powershell
+--no-progress
+--proxy=VALUE
+--proxy-user=VALUE
+--proxy-password=VALUE
+--proxy-bypass-list=VALUE
+--proxy-bypass-on-local
+--log-file=VALUE
+--skipcompatibilitychecks, --skip-compatibility-checks
+--ignore-http-cache
+-s, --source=VALUE
+--version=VALUE
+--pre, --prerelease
+--x86, --forcex86
+--ia, --installargs, --install-args, --installarguments, --install-arguments=VALUE
+-o, --override, --overrideargs, --overridearguments, --override-arguments
+--notsilent, --not-silent
+--params, --parameters, --pkgparameters, --packageparameters, --package-parameters=VALUE
+--argsglobal, --args-global, --installargsglobal, --install-args-global, --applyargstodependencies, --apply-args-to-dependencies, --apply-install-arguments-to-dependencies
+--paramsglobal, --params-global, --packageparametersglobal, --package-parameters-global, --applyparamstodependencies, --apply-params-to-dependencies, --apply-package-parameters-to-dependencies
+--allowdowngrade, --allow-downgrade
+-i, --ignoredependencies, --ignore-dependencies
+-n, --skippowershell, --skip-powershell, --skipscripts, --skip-scripts, --skip-automation-scripts
+--failonunfound, --fail-on-unfound
+--ignore-unfound
+--failonnotinstalled, --fail-on-not-installed
+-u, --user=VALUE
+-p, --password=VALUE
+--cert=VALUE
+--cp, --certpassword=VALUE
+--ignorechecksum, --ignore-checksum, --ignorechecksums, --ignore-checksums
+--allowemptychecksum, --allowemptychecksums, --allow-empty-checksums
+--allowemptychecksumsecure, --allowemptychecksumssecure, --allow-empty-checksums-secure
+--requirechecksum, --requirechecksums, --require-checksums
+--checksum, --downloadchecksum, --download-checksum=VALUE
+--checksum64, --checksumx64, --downloadchecksumx64, --download-checksum-x64=VALUE
+--checksumtype, --checksum-type, --downloadchecksumtype, --download-checksum-type=VALUE
+--checksumtype64, --checksumtypex64, --checksum-type-x64, --downloadchecksumtypex64, --download-checksum-type-x64=VALUE
+--ignorepackagecodes, --ignorepackageexitcodes, --ignore-package-codes, --ignore-package-exit-codes
+--usepackagecodes, --usepackageexitcodes, --use-package-codes, --use-package-exit-codes
+--except=VALUE
+--stoponfirstfailure, --stop-on-first-failure, --stop-on-first-package-failure
+--skip-if-not-installed, --only-upgrade-installed, --skip-when-not-installed
+--install-if-not-installed
+--exclude-pre, --exclude-prerelease, --exclude-prereleases
+--userememberedargs, --userememberedarguments, --userememberedoptions, --use-remembered-args, --use-remembered-arguments, --use-remembered-options
+--ignorerememberedargs, --ignorerememberedarguments, --ignorerememberedoptions, --ignore-remembered-args, --ignore-remembered-arguments, --ignore-remembered-options
+--exitwhenrebootdetected, --exit-when-reboot-detected
+--ignoredetectedreboot, --ignore-detected-reboot
+--disable-repository-optimizations, --disable-package-repository-optimizations
+--pin, --pinpackage, --pin-package
+--skiphooks, --skip-hooks
+--ignore-pinned
+--include-configured-sources
+--sdc, --skipdownloadcache, --skip-download-cache
+--dc, --downloadcache, --download-cache, --use-download-cache
+--svc, --skipvirus, --skip-virus, --skipviruscheck, --skip-virus-check
+--virus, --viruscheck, --virus-check
+--viruspositivesmin, --virus-positives-minimum=VALUE
+--install-arguments-sensitive=VALUE
+--package-parameters-sensitive=VALUE
+--dir, --directory, --installdir, --installdirectory, --install-dir, --install-directory=VALUE
+--bps, --maxdownloadrate, --max-download-rate, --maxdownloadbitspersecond, --max-download-bits-per-second, --maximumdownloadbitspersecond, --maximum-download-bits-per-second=VALUE
+--reduce, --reduce-package-size, --deflate, --deflate-package-size
+--no-reduce, --no-reduce-package-size, --no-deflate, --no-deflate-package-size
+--reduce-nupkg-only, --deflate-nupkg-only
+--exclude-chocolatey-packages-during-upgrade-all
+--include-chocolatey-packages-during-upgrade-all
+--reason, --pin-reason, --note=VALUE
+--use-self-service, --force-self-service
