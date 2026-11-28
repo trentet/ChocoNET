@@ -1,0 +1,180 @@
+{
+  "version": 1,
+  "retroactive_until": "15c48ec6fa2bbdcdfd37f438f4d593c531a16c00",
+  "retroactive_note": "ChocoNET master when tracing began (28 Nov 2026). Its lines were written in 2020 before any spec; they are traced afterwards and exempt from the order check only.",
+  "code": {
+    "exclude": []
+  },
+  "record": [
+    {
+      "id": "REC-CN-README",
+      "at": "2020-03-05T23:15:13-07:00",
+      "where": "git:trentet/ChocoNET@ce03ecab5a8d07379a50fec70963db4cc4111796:README.md (author: Trent)",
+      "sha256": "c0c6b7f3abf8a84fbaace7ce85e3551d2dfce2152daa13109e657edd668bdb13"
+    },
+    {
+      "id": "REC-CN-COMMIT",
+      "at": "2020-03-28T12:35:39-06:00",
+      "where": "git:trentet/ChocoNET@15c48ec6fa2bbdcdfd37f438f4d593c531a16c00:commit message (author: Trent Thomas)",
+      "sha256": "7ebb5a9b63d597f140b173fafa3fdced8c7a148cfba2cb8fd431d1beeb305e66"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "CN-01",
+      "source": "REC-CN-README",
+      "quote_span": [
+        11,
+        91
+      ],
+      "quote_sha256": "208c029ecf29ece0980c6130de0d1116bc4d4e81594f54fbe9d20e7846f37895"
+    },
+    {
+      "id": "CN-02",
+      "source": "REC-CN-README",
+      "quote_span": [
+        92,
+        194
+      ],
+      "quote_sha256": "14ca4f52746bfffcaa85cbed0120fb8496c145d15fd904c5288b63359ea5a84f"
+    },
+    {
+      "id": "CN-03",
+      "source": "REC-CN-COMMIT",
+      "quote_span": [
+        16,
+        70
+      ],
+      "quote_sha256": "a6a95d05542ee1581d1e072b158f6671498c466414525de14c12cf5f33f2e6a6"
+    }
+  ],
+  "use_cases": [
+    {
+      "id": "UC-CN-01",
+      "requirements": [
+        "CN-01"
+      ],
+      "text": "A program references the library and gets an object for the choco program that holds its commands."
+    },
+    {
+      "id": "UC-CN-02",
+      "requirements": [
+        "CN-02"
+      ],
+      "text": "A program builds an upgrade command for one or more packages, or for all, with switches, and outputs the choco command line."
+    },
+    {
+      "id": "UC-CN-03",
+      "requirements": [
+        "CN-02"
+      ],
+      "text": "A program adds an upgrade switch through its own type; the switch is output as Chocolatey's documentation writes it, with its value after '='."
+    },
+    {
+      "id": "UC-CN-04",
+      "requirements": [
+        "CN-02"
+      ],
+      "text": "Type safety: every upgrade switch is chosen from one fixed list, each entry has its switch text and exactly one type."
+    },
+    {
+      "id": "UC-CN-05",
+      "requirements": [
+        "CN-01",
+        "CN-03"
+      ],
+      "text": "The other choco commands have their own types, left empty while only the upgrade command is worked on."
+    },
+    {
+      "id": "UC-CN-06",
+      "requirements": [
+        "CN-01"
+      ],
+      "text": "The code builds as a library assembly named ChocoNET."
+    }
+  ],
+  "tests": [
+    {
+      "id": "TC-CN-01",
+      "use_case": "UC-CN-01",
+      "requirements": [
+        "CN-01"
+      ],
+      "file": "tests/ChocoNET.Tests/ProgramModelTests.cs"
+    },
+    {
+      "id": "TC-CN-02",
+      "use_case": "UC-CN-02",
+      "requirements": [
+        "CN-02"
+      ],
+      "file": "tests/ChocoNET.Tests/UpgradeCommandTests.cs"
+    },
+    {
+      "id": "TC-CN-03",
+      "use_case": "UC-CN-02",
+      "requirements": [
+        "CN-02"
+      ],
+      "file": "tests/ChocoNET.Tests/UpgradeCommandTests.cs"
+    },
+    {
+      "id": "TC-CN-04",
+      "use_case": "UC-CN-03",
+      "requirements": [
+        "CN-02"
+      ],
+      "file": "tests/ChocoNET.Tests/SwitchTests.cs"
+    },
+    {
+      "id": "TC-CN-05",
+      "use_case": "UC-CN-03",
+      "requirements": [
+        "CN-02"
+      ],
+      "file": "tests/ChocoNET.Tests/SwitchTests.cs"
+    },
+    {
+      "id": "TC-CN-06",
+      "use_case": "UC-CN-04",
+      "requirements": [
+        "CN-02"
+      ],
+      "file": "tests/ChocoNET.Tests/SwitchListTests.cs"
+    },
+    {
+      "id": "TC-CN-07",
+      "use_case": "UC-CN-04",
+      "requirements": [
+        "CN-02"
+      ],
+      "file": "tests/ChocoNET.Tests/SwitchListTests.cs"
+    },
+    {
+      "id": "TC-CN-08",
+      "use_case": "UC-CN-05",
+      "requirements": [
+        "CN-01",
+        "CN-03"
+      ],
+      "file": "tests/ChocoNET.Tests/PlaceholderCommandTests.cs"
+    },
+    {
+      "id": "TC-CN-09",
+      "use_case": "UC-CN-06",
+      "requirements": [
+        "CN-01"
+      ],
+      "file": "tests/ChocoNET.Tests/AssemblyTests.cs"
+    },
+    {
+      "id": "TC-CN-10",
+      "use_case": "UC-CN-01",
+      "requirements": [
+        "CN-01",
+        "CN-02"
+      ],
+      "file": "tests/ChocoNET.Tests/Runner.cs"
+    }
+  ]
+}
