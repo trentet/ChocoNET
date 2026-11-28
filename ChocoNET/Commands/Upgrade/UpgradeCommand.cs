@@ -1,4 +1,5 @@
-﻿using CLITools.Models;
+// trace: TC-CN-02, TC-CN-03
+using CLITools.Models;
 using ChocoNET.Commands.Upgrade.Switches;
 using ChocoNET.Extensions;
 using System.Collections.Generic;
@@ -9,6 +10,7 @@ namespace ChocoNET.Commands.Upgrade
 {
     class UpgradeCommand : CLICommand
     {
+// trace: TC-CN-06, TC-CN-07
         public enum SwitchOptions
         {
             [Description("help")]
@@ -161,6 +163,7 @@ namespace ChocoNET.Commands.Upgrade
             DEFLATE_NUPKG_ONLY
         }
 
+// trace: TC-CN-02, TC-CN-03
         private List<string> packageNames = new List<string>();
         private Dictionary<SwitchOptions, UpgradeSwitch> switches = new Dictionary<SwitchOptions, UpgradeSwitch>();
 
@@ -186,6 +189,7 @@ namespace ChocoNET.Commands.Upgrade
             }
         }
 
+// trace: HELD-CN-01
         //public UpgradeCommand(
         //    Choco parent,
         //    UpgradeSwitch upgradeSwitch
@@ -271,5 +275,6 @@ namespace ChocoNET.Commands.Upgrade
         //{
         //    this.Switches.Add(upgradeSwitch.SwitchOption, upgradeSwitch);
         //}
+// trace: TC-CN-02, TC-CN-03
     }
 }

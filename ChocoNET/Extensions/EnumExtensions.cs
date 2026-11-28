@@ -1,4 +1,5 @@
-﻿using System;
+// trace: TC-CN-07
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Globalization;

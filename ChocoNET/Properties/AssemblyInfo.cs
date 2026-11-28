@@ -1,4 +1,5 @@
-﻿using System.Reflection;
+// trace: TC-CN-09
+using System.Reflection;
 using System.Runtime.CompilerServices;
 using System.Runtime.InteropServices;
 
